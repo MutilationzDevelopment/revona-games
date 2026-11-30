@@ -1,0 +1,32 @@
+{
+  "games": [
+    {
+      "id": "saltline",
+      "slug": "saltline",
+      "title": "Saltline",
+      "tagline": "Example entry. Same shape as a library.js game.",
+      "developer": "Example Studio",
+      "publisher": "Example Studio",
+      "release": "2026-01-01",
+      "genre": "Adventure",
+      "platform": "PC",
+      "sizeGB": 4,
+      "price": {
+        "USD": 19.99,
+        "EUR": 18.99,
+        "GBP": 16.99
+      }
+    }
+  ],
+  "ratings": {
+    "saltline": {
+      "esrb": {
+        "rating": "T",
+        "descriptors": [
+          "Violence"
+        ]
+      },
+      "pegi": 12
+    }
+  }
+}
