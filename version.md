@@ -1,7 +1,11 @@
-version: 1.0.1
+version: 1.2.0
 priority: no
-exe: RevonaInstaller-1.0.1.exe
-reasons:
+exe: RevonaInstaller-1.2.0.exe
+reasons: compat
+
+## 1.2.0 - 2026-11-29 
+- new: Release notes now has it's own page when filled.
+- new: Added a bar when launcher is out of date, but update not required.
 
 ## 1.0.1 - 2026-11-29 
 - fix: Updating the launcher bringing up a window
