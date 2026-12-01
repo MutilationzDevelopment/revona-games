@@ -1,9 +1,9 @@
-version: 1.3.0-alpha
+version: 1.3.0
 priority: yes
-exe: RevonaInstaller-1.3.0-alpha.exe
+exe: RevonaInstaller-1.3.0.exe
 reasons: compat, backend
 
-## 1.3.0-alpha - 2026-11-30 [priority]
+## 1.3.0 - 2026-11-30 [priority]
 - new: Added cloud-saving, will be integrated in future games.
 - fix: Security update.
 
