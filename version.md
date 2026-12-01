@@ -1,7 +1,11 @@
-version: 1.2.2
+version: 1.2.3
 priority: yes
-exe: RevonaInstaller-1.2.2.exe
+exe: RevonaInstaller-1.2.3.exe
 reasons: backend
+
+## 1.2.3 - 2026-11-30 [priority]
+- new: Ready for the general public. Welcome to Revona Launcher! Home of all Revona titles.
+- fix: Security patch fix
 
 ## 1.2.2 - 2026-11-29 [priority]
 - new: Ready for the general public. Welcome to Revona Launcher! Home of all Revona titles.
