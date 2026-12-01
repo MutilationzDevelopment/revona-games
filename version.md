@@ -1,7 +1,11 @@
-version: 1.2.3
+version: 1.3.0-alpha
 priority: yes
-exe: RevonaInstaller-1.2.3.exe
-reasons: backend
+exe: RevonaInstaller-1.3.0-alpha.exe
+reasons: compat, backend
+
+## 1.3.0-alpha - 2026-11-30 [priority]
+- new: Added cloud-saving, will be integrated in future games.
+- fix: Security update.
 
 ## 1.2.3 - 2026-11-30 [priority]
 - new: Ready for the general public. Welcome to Revona Launcher! Home of all Revona titles.
