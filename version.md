@@ -2,10 +2,18 @@ version: 1.3.0
 priority: yes
 exe: RevonaInstaller-1.3.0.exe
 reasons: compat, backend
-preview: 1.4.1-alpha
-preview_exe: RevonaInstaller-1.4.1-alpha.exe
+preview: 1.5.0-alpha.1
+preview_exe: RevonaInstaller-1.5.0-alpha.1.exe
 
-## 1.4.1-alpha - 2026-12-1
+## 1.5.0-alpha.1 - 2026-12-02
+- fix: No message informing users of a preview version.
+- fix: Fixed games being removed from accounts.
+- fix: Store saying you already own a game that you don't own.
+- new: Added multiple cards that you can save.
+- new: New payment method UI with more then one card.
+- new: Full achievements UI when necessary.
+
+## 1.4.1-alpha - 2026-12-01
 - new: Redesigned installer.
 - new: Onboarding for first-time installers.
 - new: Options to repair or uninstall when opening the installer you already have.
