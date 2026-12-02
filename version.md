@@ -2,6 +2,13 @@ version: 1.3.0
 priority: yes
 exe: RevonaInstaller-1.3.0.exe
 reasons: compat, backend
+preview: 1.4.1-alpha
+preview_exe: RevonaInstaller-1.4.1-alpha.exe
+
+## 1.4.1-alpha - 2026-12-1
+- new: Redesigned installer.
+- new: Onboarding for first-time installers.
+- new: Options to repair or uninstall when opening the installer you already have.
 
 ## 1.3.0 - 2026-11-30 [priority]
 - new: Added cloud-saving, will be integrated in future games.
